@@ -579,6 +579,8 @@ var __rtPWA=(function(){
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',iniciar);else iniciar();
 })();
 </script>
+<script>/* Muestrario y acceso desde vendedores (?muestra=1 o ?vend=1): sin carteles de demo ni de prueba, que ensucian la vista */
+(function(){try{var q=new URLSearchParams(location.search);if(q.get('muestra')==='1'||q.get('vend')==='1')sessionStorage.setItem('rt_limpio','1');if(sessionStorage.getItem('rt_limpio')!=='1')return;window.RT_LIMPIO=true;var s=document.createElement('style');s.textContent='.demo-countdown{display:none!important}';document.head.appendChild(s);}catch(e){}})();</script>
 </head>
 <body>
 
